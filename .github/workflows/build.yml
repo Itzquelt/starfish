@@ -20,7 +20,7 @@ jobs:
 
       - name: Configure CMake (Stub mode)
         run: |
-          cmake -B build -G "Visual Studio 17 2022" -A x64 `
+          cmake -B build -A x64 `
             -DSTARFISH_USE_SHVI=OFF `
             -DSTARFISH_ENABLE_IMGUI=ON `
             -DSTARFISH_FETCH_DEPS=ON `
@@ -29,8 +29,9 @@ jobs:
       - name: Build Release
         run: cmake --build build --config Release --parallel
 
-      - name: Run stub smoke test
+      - name: Run tests & stub smoke test
         run: |
+          ctest --test-dir build -C Release --output-on-failure
           .\build\Release\starfish_stub_runner.exe
 
       - name: Upload plugin artifact
@@ -38,6 +39,7 @@ jobs:
         with:
           name: starfish-windows-stub
           path: |
+            build/Release/starfish_tint.asi
             build/Release/starfish.asi
             build/Release/config/fursuits.json
             build/Release/starfish_stub_runner.exe
