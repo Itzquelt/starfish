@@ -1,0 +1,10 @@
+{
+  "id": "starfish",
+  "name": "Starfish",
+  "version": "1.0.0",
+  "description": "Modular fursuit manager using VISE UI and hot-reloadable Luau scripting.",
+  "entry": "main.luau",
+  "config": "config/fursuits.json",
+  "author": "Starfish Contributors",
+  "license": "MIT"
+}

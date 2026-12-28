@@ -1,0 +1,232 @@
+{
+  "schemaVersion": 1,
+  "comment": "Generic suit registry for Starfish. C++ stub fields remain placeholders; verified Luau garment hashes are recorded per-part for the VISE prototype (visual confirmation pending in-game).",
+  "suits": [
+    {
+      "id": "fox",
+      "displayName": "Fox",
+      "modelName": "starfish_placeholder_fox",
+      "author": "Starfish Contributors",
+      "tags": [
+        "fox",
+        "verified-garment-hashes"
+      ],
+      "defaultPreset": "full_suit",
+      "presets": {
+        "full_suit": [
+          "head",
+          "torso",
+          "hands",
+          "legs",
+          "feet",
+          "tail",
+          "accessories"
+        ],
+        "partial": [
+          "head",
+          "hands",
+          "feet",
+          "tail"
+        ],
+        "civilian": []
+      },
+      "parts": {
+        "head": {
+          "kind": "prop",
+          "propIndex": 0,
+          "drawableId": 0,
+          "textureId": 0,
+          "toggleable": true,
+          "note": "Verified garment hashes (Luau): 0xC69879C5 (default), 0xB6F2DA7A (alt). Visual confirmation pending.",
+          "verifiedGarmentHashes": [
+            "0xC69879C5",
+            "0xB6F2DA7A"
+          ]
+        },
+        "torso": {
+          "kind": "component",
+          "componentId": 11,
+          "drawableId": 0,
+          "textureId": 0,
+          "toggleable": true,
+          "note": "Verified garment hashes (Luau): 0x408405AA (orange), 0x6DF7E091, 0x6515CECD. Default variant 0x44E21C90; visual confirmation pending.",
+          "verifiedGarmentHashes": [
+            "0x408405AA",
+            "0x6DF7E091",
+            "0x6515CECD"
+          ],
+          "verifiedOutfitVariant": "0x44E21C90"
+        },
+        "hands": {
+          "kind": "component",
+          "componentId": 3,
+          "drawableId": 0,
+          "textureId": 0,
+          "toggleable": true,
+          "note": "Verified garment hashes (Luau): 0xECD49679, 0x23A0040F, 0x31E1A092. Visual confirmation pending.",
+          "verifiedGarmentHashes": [
+            "0xECD49679",
+            "0x23A0040F",
+            "0x31E1A092"
+          ]
+        },
+        "legs": {
+          "kind": "component",
+          "componentId": 4,
+          "drawableId": 0,
+          "textureId": 0,
+          "toggleable": true,
+          "note": "Placeholder legs slot (no standalone verified garment hash yet)."
+        },
+        "feet": {
+          "kind": "component",
+          "componentId": 6,
+          "drawableId": 0,
+          "textureId": 0,
+          "toggleable": true,
+          "note": "Verified garment hashes (Luau): 0x8C896B7A, 0x37D14207, 0x07E75FF4, 0xA839D1AC. 0x37D14207 may require variant/removal testing; visual confirmation pending.",
+          "verifiedGarmentHashes": [
+            "0x8C896B7A",
+            "0x37D14207",
+            "0x07E75FF4",
+            "0xA839D1AC"
+          ]
+        },
+        "tail": {
+          "kind": "component",
+          "componentId": 8,
+          "drawableId": 0,
+          "textureId": 0,
+          "toggleable": true,
+          "note": "Verified garment hashes (Luau): 0x918A3C27, 0x7FE398DA. Visual confirmation pending.",
+          "verifiedGarmentHashes": [
+            "0x918A3C27",
+            "0x7FE398DA"
+          ]
+        },
+        "accessories": {
+          "kind": "prop",
+          "propIndex": 1,
+          "drawableId": 0,
+          "textureId": 0,
+          "toggleable": true,
+          "note": "Placeholder accessories prop slot (no verified garment hash yet)."
+        }
+      }
+    },
+    {
+      "id": "lion",
+      "displayName": "Lion",
+      "modelName": "starfish_placeholder_lion",
+      "author": "Starfish Contributors",
+      "tags": [
+        "lion",
+        "feline",
+        "verified-garment-hashes"
+      ],
+      "defaultPreset": "full_suit",
+      "presets": {
+        "full_suit": [
+          "head",
+          "torso",
+          "hands",
+          "legs",
+          "feet",
+          "tail",
+          "accessories"
+        ],
+        "partial": [
+          "head",
+          "hands",
+          "tail",
+          "accessories"
+        ],
+        "civilian": []
+      },
+      "parts": {
+        "head": {
+          "kind": "prop",
+          "propIndex": 0,
+          "drawableId": 1,
+          "textureId": 0,
+          "toggleable": true,
+          "note": "Verified garment hash (Luau): 0xF253EF95 (default), alts 0xB6F2DA7A/0xC69879C5. Visual confirmation pending.",
+          "verifiedGarmentHashes": [
+            "0xF253EF95",
+            "0xB6F2DA7A",
+            "0xC69879C5"
+          ]
+        },
+        "torso": {
+          "kind": "component",
+          "componentId": 11,
+          "drawableId": 1,
+          "textureId": 0,
+          "toggleable": true,
+          "note": "Verified garment hashes (Luau): 0x408405AA (orange), 0x6DF7E091, 0x6515CECD. Default variant 0x44E21C90; visual confirmation pending.",
+          "verifiedGarmentHashes": [
+            "0x408405AA",
+            "0x6DF7E091",
+            "0x6515CECD"
+          ],
+          "verifiedOutfitVariant": "0x44E21C90"
+        },
+        "hands": {
+          "kind": "component",
+          "componentId": 3,
+          "drawableId": 1,
+          "textureId": 0,
+          "toggleable": true,
+          "note": "Verified garment hashes (Luau): 0xECD49679, 0x23A0040F, 0x31E1A092. Visual confirmation pending.",
+          "verifiedGarmentHashes": [
+            "0xECD49679",
+            "0x23A0040F",
+            "0x31E1A092"
+          ]
+        },
+        "legs": {
+          "kind": "component",
+          "componentId": 4,
+          "drawableId": 1,
+          "textureId": 0,
+          "toggleable": true,
+          "note": "Placeholder legs slot (no standalone verified garment hash yet)."
+        },
+        "feet": {
+          "kind": "component",
+          "componentId": 6,
+          "drawableId": 1,
+          "textureId": 0,
+          "toggleable": true,
+          "note": "Verified garment hashes (Luau): 0x8C896B7A, 0x37D14207, 0x07E75FF4, 0xA839D1AC. 0x37D14207 may require variant/removal testing; visual confirmation pending.",
+          "verifiedGarmentHashes": [
+            "0x8C896B7A",
+            "0x37D14207",
+            "0x07E75FF4",
+            "0xA839D1AC"
+          ]
+        },
+        "tail": {
+          "kind": "component",
+          "componentId": 8,
+          "drawableId": 1,
+          "textureId": 0,
+          "toggleable": true,
+          "note": "Verified garment hashes (Luau): 0x918A3C27, 0x7FE398DA. Visual confirmation pending.",
+          "verifiedGarmentHashes": [
+            "0x918A3C27",
+            "0x7FE398DA"
+          ]
+        },
+        "accessories": {
+          "kind": "prop",
+          "propIndex": 2,
+          "drawableId": 0,
+          "textureId": 0,
+          "toggleable": true,
+          "note": "Placeholder accessories prop slot (no verified garment hash yet)."
+        }
+      }
+    }
+  ]
+}

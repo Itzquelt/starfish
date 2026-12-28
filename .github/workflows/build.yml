@@ -1,0 +1,49 @@
+name: Build Starfish (Stub Mode)
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  build-windows-stub:
+    runs-on: windows-latest
+    defaults:
+      run:
+        shell: pwsh
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Configure CMake (Stub mode)
+        run: |
+          cmake -B build -G "Visual Studio 17 2022" -A x64 `
+            -DSTARFISH_USE_SHVI=OFF `
+            -DSTARFISH_ENABLE_IMGUI=ON `
+            -DSTARFISH_FETCH_DEPS=ON `
+            -DSTARFISH_BUILD_STUB_RUNNER=ON
+
+      - name: Build Release
+        run: cmake --build build --config Release --parallel
+
+      - name: Run stub smoke test
+        run: |
+          .\build\Release\starfish_stub_runner.exe
+
+      - name: Upload plugin artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: starfish-windows-stub
+          path: |
+            build/Release/starfish.asi
+            build/Release/config/fursuits.json
+            build/Release/starfish_stub_runner.exe
+
+  # NOTE: Add a separate SHVI SDK build job once a redistributable/CI-accessible
+  # ScriptHook VI SDK checkout path is configured (e.g. via repository secrets or
+  # self-hosted runner with SHVI_SDK set):
+  #   cmake -B build-shvi -G "Visual Studio 17 2022" -A x64 `
+  #     -DSTARFISH_USE_SHVI=ON -DSTARFISH_SHVI_SDK="$env:SHVI_SDK"
