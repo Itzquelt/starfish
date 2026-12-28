@@ -87,5 +87,8 @@ cmake -B build -G "Visual Studio 17 2022" -A x64 -DSTARFISH_USE_SHVI=OFF -DSTARF
 
 **THERE MAY BE MORE BUGS/LIMITATIONS THEN LISTED!**
 
+## Credits
+Made with **Gemini Helium** (via Antigravity), **Deepseek V4.1 Flash 1214**, and **Qwen 4 35B A3B** (via OpenCode).
+
 ## License
 Licensed under the **MIT License** — see [LICENSE](LICENSE).
